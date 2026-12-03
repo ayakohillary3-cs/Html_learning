@@ -1,0 +1,25 @@
+    .container{
+        width: 320px;
+        height: 180px;
+        background-color: rgb(104, 104, 104);
+        position: fixed;
+        bottom: 15px;
+        right: 15px;
+      }
+
+      .close-button{
+        background-color: black;
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+        position: absolute;
+        top: -15px;
+        left: -15px;
+        border: none;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+

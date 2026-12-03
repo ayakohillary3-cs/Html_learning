@@ -1,0 +1,34 @@
+    .header{
+        border: 1px solid gray;
+        border-radius: 4px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 15px;
+        padding-left: 15px;
+      }
+      .home-section,
+      .notifications-section,
+      .messages-section{
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .home-tab,
+      .notification-tab,
+      .messages-tab{
+        font-family: arial;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      .home-button,
+      .notification-button,
+      .message-button{
+        background-color: rgb(25, 59, 210);
+        color: white;
+        font-size: 15px;
+        font-weight: bold;
+        border: none;
+        border-radius: 100px;
+      }
+

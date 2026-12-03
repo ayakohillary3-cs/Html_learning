@@ -1,0 +1,37 @@
+.shadow-button
+
+  {
+
+    background-color: black;
+
+    color: white;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    padding: 8px 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: shadow 0.15s;
+
+    box-shadow: 3px 3px 5px rgba(0,0,0,0.2);
+
+  }
+
+   .shadow-button:active
+
+  {
+
+    margin-top: 3px;
+
+    margin-left: 3px;
+
+    box-shadow: none;
+
+  }

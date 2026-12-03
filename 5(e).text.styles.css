@@ -1,0 +1,48 @@
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .title{
+    color: rgb(192, 111, 20);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .subtitle{
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 8px;
+  }
+
+  .content{
+    font-size: 47px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+
+  .conclusion{
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .buy-button{
+    font-family: Arial;
+    font-weight: bold;
+    font-size: 10px;
+    background-color: rgb(59,108,234);
+    color: white;
+    border: none;
+    border-radius: 18px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-right: 12px;
+    text-align: center;
+    width: 50px;
+    margin-left: 200px;
+    cursor: pointer;
+  }

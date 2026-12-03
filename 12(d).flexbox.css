@@ -1,0 +1,14 @@
+    .container{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        border: 1px solid grey;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        max-height: 50px;
+      }
+
+      .container-input{
+        background-color: pink;
+      }
+

@@ -1,0 +1,37 @@
+    p{
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      
+      .section{
+        display: inline-block;
+        font-family: arial;
+        vertical-align: middle;
+        margin-bottom: 20px;
+      }
+
+      .photo{
+        width: 200px;
+      }
+
+      .bio{
+        display: inline-block;
+        margin-left: 6px;
+        vertical-align: top;
+        line-height: 25px;
+      }
+
+      .title{
+        width: 250px;
+        font-size: 20px;
+        font-weight: 700;
+        font-family: roboto;
+      }
+
+      .subtitle,
+      .conclusion{
+        color: grey;
+        font-weight: bold;
+      }
+
+

@@ -1,0 +1,40 @@
+.facebook-section{
+        display: inline-block;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        vertical-align: middle;
+      }
+      
+      .picture {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px; 
+     }
+
+      .name {
+       font-weight: bold;
+       font-size: 20px;
+       margin-top: 0; 
+       margin-bottom: 4px;
+    }
+
+     .photo{
+       margin-top: 0;
+       margin-bottom: 12px;
+   }
+
+
+      .friend-button{
+        background-color: rgb(24, 119, 242);
+        color: white;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 20px;
+        padding-left: 20px;
+        border: none;
+        border-radius: 6px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+      }

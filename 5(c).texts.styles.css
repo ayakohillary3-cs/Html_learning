@@ -1,0 +1,38 @@
+p{
+   font-family: Verdana;
+   margin-top: 0;
+   margin-bottom: 0;
+ } 
+  
+  .course-text{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .beginner-text{
+    font-size: 25px;
+    font-weight: bold;
+    color: grey;
+    margin-bottom: 20px;
+  }
+
+  .text{
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    width: 300px;
+    margin-bottom: 20px;
+  }
+
+  .getstarted-button{
+    background-color: green;
+    color: white;
+    font-family: Verdana;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }

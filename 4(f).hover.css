@@ -1,0 +1,30 @@
+.tweet-button
+
+  {
+
+    background-color: rgb(29, 155, 240);
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 20px;
+
+    padding: 10px 16px;
+
+    border-radius: 18px;
+
+    border: none;
+  
+  }
+
+  .tweet-button:hover 
+  
+  {
+    
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+
+  }
+
+
+

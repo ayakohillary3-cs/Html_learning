@@ -1,0 +1,17 @@
+.youtube{
+        background-color: rgb(68, 67, 67);
+        border-width: 1px; 
+        border-style:solid;
+        border-color: grey;
+        color: white;
+        display: inline-block;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-right: 10px;
+        padding-left: 10px;
+      }
+
+      p{
+        font-size: 20px;
+        font-weight: bold;
+      }

@@ -1,0 +1,50 @@
+.title{
+         font-size: 30px;
+         margin-bottom: 20px;
+         font-weight: bold;
+       }
+
+      .pickup-input,
+      .destination-input{
+        display: block;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        padding-right: 6px;
+        padding-left: 6px;
+        width: 200px;
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+
+   .request-button{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+
+    .request-button:hover{
+      opacity: 0.7s;
+    }
+
+      .schedule-button{
+    background-color: rgb(194, 194, 194);
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    cursor: pointer;
+    margin-left: 10px;
+      }

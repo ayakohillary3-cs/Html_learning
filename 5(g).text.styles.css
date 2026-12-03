@@ -1,0 +1,25 @@
+  p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .profile{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .gmail{
+    font-size: 15px;
+    color: grey;
+    font-weight: none;
+  }
+
+  .content{
+    margin-bottom: 10px;
+    }
+
+  .mention{
+    color: rgb(27,113,216);
+  }

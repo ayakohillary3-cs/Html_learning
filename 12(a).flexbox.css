@@ -1,0 +1,13 @@
+      .container-grid{
+        display: flex;
+      }
+
+      .first-grid{
+        background-color: lightblue;
+        width: 200px;
+      }
+
+      .second-grid{
+        background-color: pink;
+        width: 75px;
+      }
