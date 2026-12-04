@@ -13,24 +13,25 @@
         width: 60px;
         height: 60px;
         border-radius: 50%;
-        object-fit: cover;
+        vertical-align: middle;
       }
 
       .user-info{
         margin-left: 8px;
         text-align: center;
         display: inline-block;
+        vertical-align: middle;
       }
 
       .name{
         font-size: 15px;
         font-weight: bold;
-        margin-bottom: 12px;
+        margin-bottom: 4px;
       }
 
       .bio{
         color: grey;
-        width: 70px;
+        width: 100px;
       }
 
       .follow-button{
@@ -38,10 +39,9 @@
         color: white;
         border: none;
         border-radius: 4px;
-        padding-top: 8px;
-        padding-bottom: 8px;
-        padding-left: 12px;
-        padding-right: 12px;
+        padding: 8px 12px;
+        margin-left: 100px;
+        vertical-align: middle;
         cursor: pointer;
       }
 

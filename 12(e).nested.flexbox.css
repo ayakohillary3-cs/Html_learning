@@ -1,0 +1,78 @@
+    .div{
+      font-family: arial;
+    }
+    
+    .tweet{
+        display: flex;
+        flex-direction: row;
+      }
+
+      .profile-photo-column{
+        margin-right: 12px;
+      }
+
+      .profile-photo{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .tweet-column{
+        flex: 1;
+      }
+
+      .header{
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 5px; 
+      }
+
+      .author-name{
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .author-handle{
+        font-size: 16px;
+        font-weight: bold;
+        color: gray;
+      }
+
+      .tweet-content{
+        width: 300px;
+        line-height: 20px;
+        margin-bottom: 12px;
+      }
+
+      .video-preview{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        overflow: hidden;
+        border-style: solid;
+        border-width: 1px;
+        border-color: gray;
+        border-radius: 8px;
+     }
+
+      .thumbnail{
+        width: 100px;
+        height: 100px;
+        background-color: gray;
+        margin-right: 10px;
+      }
+
+      .video-info-column{
+        flex: 1;
+      }
+
+      .website{
+        color: gray;
+        margin-bottom: 10px;
+      }
+
+      .video-title{
+        line-height: 22px;
+      }
+

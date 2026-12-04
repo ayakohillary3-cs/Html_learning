@@ -1,17 +1,19 @@
      .column{
-        display: grid;
-        grid-template-columns: 50px 1fr 75px;
+        display: flex;
       }
 
       .one{
         background-color: lightblue;
+        width: 50px;
       }
 
       .two{
         background-color: pink;
+        flex: 1;
       }
 
       .three{
         background-color: lightblue;
+        width: 75px;
       }
 

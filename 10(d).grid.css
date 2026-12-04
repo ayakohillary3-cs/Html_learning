@@ -59,4 +59,9 @@
       margin-top: 8px;
     }
 
+   .mutual-friend {
+     display: flex;
+     align-items: center;
+   }
+
     
