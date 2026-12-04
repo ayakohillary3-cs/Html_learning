@@ -1,0 +1,10 @@
+    .item-flex{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+     }
+
+      .row-flex{
+        background-color: pink;
+      }
+

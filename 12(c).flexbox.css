@@ -1,10 +1,58 @@
-    .item-flex{
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-     }
-
-      .row-flex{
-        background-color: pink;
+    .title{
+        color: gray;
+        font-size: 13px;
+        margin-bottom: 12px;
       }
 
+      .email-container{
+        display: flex;
+        align-items: flex-start;
+      }
+     
+      .left-section{
+        display: flex;
+        
+      }
+
+      .sender-profile{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+      }
+
+      .middle-section{
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        margin-left: 10px;
+        
+      }
+
+      .name-row-time{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2px;
+      }
+
+      .name{
+        font-weight: bold;
+        font-size: 15px;
+        margin: 0;
+      }
+
+      .time{
+        color: gray;
+        font-size: 12px;
+      }
+
+      .description{
+        font-weight: bold;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      .message{
+        font-size: 13px;
+        color: gray;
+      }
